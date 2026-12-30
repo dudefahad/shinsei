@@ -26,3 +26,12 @@ https://github.com/kunal-kushwaha/DSA-Bootcamp-Java
 
 #Awesome Scalability 
 https://github.com/binhnguyennus/awesome-scalability
+
+#Java-Projects-Collections
+https://github.com/kishanrajput23/Java-Projects-Collections
+
+#binhnguyennus's Awesome-scalability
+https://github.com/binhnguyennus/awesome-scalability
+
+#milanm's DevOps-Roadmap
+https://github.com/milanm/DevOps-Roadmap/tree/master
